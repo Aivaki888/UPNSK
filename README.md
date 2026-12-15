@@ -1,34 +1,29 @@
 # PlayGift — JavaScript migration
 
-The `javascript-migration` branch contains the Node.js/Express migration scaffold for PlayGift. The existing MySQL database and schema are retained.
+This branch adds HTML page versions and a Node.js/Express API. The browser-facing pages are served from `public/`; database operations and authentication run on the Node.js server. MySQL and the existing schema are retained.
 
 ## Requirements
 - Node.js 20+
 - MySQL 8+ or MariaDB 10+
-- Existing database schema from `sql/schema.sql`
+- Database imported from `sql/schema.sql`
 
 ## Run on Windows
-1. Install Node.js 20 or newer: https://nodejs.org/
-2. Start your MySQL server.
-3. Run `start.bat`.
-4. Configure the generated `.env` file if your MySQL credentials differ from the defaults.
+1. Install Node.js 20+: https://nodejs.org/
+2. Start MySQL and import `sql/schema.sql` into the `giftshop` database.
+3. Run `start.bat` (it creates `.env` from `.env.example` on first launch).
+4. Check the MySQL credentials in `.env`.
 5. Open http://127.0.0.1:8765
 
-## Run manually
-```bash
-npm install
-cp .env.example .env
-npm start
-```
+## HTML pages
+The Node server serves the HTML pages in `public/`: `index.html`, `catalog.html`, `order.html`, `spin.html`, `quiz.html`, `wall.html`, `leaderboard.html`, `compare.html`, `guide.html`, `about.html`, `login.html`, `register.html`, `profile.html`, `certificates.html`, `verify.html`, `contact.html`, `favorites.html` and `print-certificate.html`.
 
-## API currently implemented
-- `GET /api/health`
-- `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/auth/me`
-- `GET /api/designs`, `GET /api/designs/:id`
-- `GET /api/favorites`, `POST /api/favorites/:designId/toggle`
-- `POST /api/certificates`, `GET /api/certificates`, `GET /api/certificates/:code`
-- `GET /api/profile`, `PATCH /api/profile`
-- `POST /api/newsletter`, `POST /api/contact`
-- `GET /api/stats`, `GET /api/leaderboard`, `GET /api/wall`, `GET /api/spin`
+## API implemented
+- Authentication: register, login, logout, current user
+- Designs and favorites
+- Create, list and verify certificates
+- Profile read/update
+- Newsletter and contact submission
+- Statistics, leaderboard, wall and random design spin
 
-The original PHP pages are intentionally retained in this migration branch until their feature parity is completed and tested. Do not delete the old PHP implementation or switch production traffic yet.
+## Migration status
+The HTML pages and shared JavaScript client are an initial migration layer, not yet verified as a complete one-to-one replacement for every legacy PHP workflow. Original PHP source files are retained in this branch as a safety reference; the Node server does not execute them. Some older PHP-only workflows still need feature-parity work and testing before the PHP files can safely be deleted.
