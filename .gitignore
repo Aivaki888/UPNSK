@@ -5,3 +5,6 @@ Thumbs.db
 .env.*
 /vendor/
 /.idea/
+
+node_modules/
+npm-debug.log*
