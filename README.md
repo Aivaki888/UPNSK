@@ -1,62 +1,34 @@
-# PlayGift — пополнение игровых кошельков
+# PlayGift — JavaScript migration
 
-Сайт на HTML, CSS, JavaScript, PHP и MySQL: регистрация, профиль, светлая/тёмная тема и покупка сертификатов на пополнение кошельков PlayStation, Xbox и Steam.
+The `javascript-migration` branch contains the Node.js/Express migration scaffold for PlayGift. The existing MySQL database and schema are retained.
 
-## Страницы
+## Requirements
+- Node.js 20+
+- MySQL 8+ or MariaDB 10+
+- Existing database schema from `sql/schema.sql`
 
-1. `index.php` — главная  
-2. `catalog.php` — каталог  
-3. `order.php` — оформление сертификата  
-4. `spin.php` — колесо удачи  
-5. `quiz.php` — подбор кошелька  
-6. `wall.php` — стена сертификатов  
-7. `leaderboard.php` — рейтинг  
-8. `compare.php` — сравнение платформ  
-9. `guide.php` — гид по подаркам  
-10. `about.php` — о проекте  
-11. `login.php` / `register.php` — вход и регистрация  
-12. `profile.php` — профиль  
-13. `certificates.php` — мои сертификаты  
-14. `verify.php` — проверка кода  
-15. `contact.php` — контакты  
+## Run on Windows
+1. Install Node.js 20 or newer: https://nodejs.org/
+2. Start your MySQL server.
+3. Run `start.bat`.
+4. Configure the generated `.env` file if your MySQL credentials differ from the defaults.
+5. Open http://127.0.0.1:8765
 
-`Ctrl/⌘ + K` — быстрый переход по страницам.
-
-## Требования
-
-- PHP 8.1+ с `pdo_mysql`  
-- MySQL 8 / MariaDB 10+  
-
-## Переменные окружения
-
-| Переменная | По умолчанию |
-|---|---|
-| `DB_HOST` | `127.0.0.1` |
-| `DB_PORT` | `3306` |
-| `DB_NAME` | `giftshop` |
-| `DB_USER` | `giftuser` |
-| `DB_PASS` | `giftpass` |
-
-## Картинки
-
-Папка: `assets/img/`. Можно заменить файлы, сохранив имена.
-
-| Файл | Назначение |
-|---|---|
-| `assets/img/logo.png` | логотип |
-| `assets/img/theme-icon.png` | иконка темы |
-| `assets/img/hero.jpg` | баннер главной |
-| `assets/img/auth.jpg` | вход / регистрация |
-| `assets/img/about.jpg` | страница «О нас» |
-| `assets/img/designs/01.jpg` … `06.jpg` | дизайны |
-
-## Структура
-
+## Run manually
+```bash
+npm install
+cp .env.example .env
+npm start
 ```
-config/database.php
-includes/
-assets/css|js|img
-sql/schema.sql
-scripts/init_db.php
-start.bat / start.sh
-```
+
+## API currently implemented
+- `GET /api/health`
+- `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/auth/me`
+- `GET /api/designs`, `GET /api/designs/:id`
+- `GET /api/favorites`, `POST /api/favorites/:designId/toggle`
+- `POST /api/certificates`, `GET /api/certificates`, `GET /api/certificates/:code`
+- `GET /api/profile`, `PATCH /api/profile`
+- `POST /api/newsletter`, `POST /api/contact`
+- `GET /api/stats`, `GET /api/leaderboard`, `GET /api/wall`, `GET /api/spin`
+
+The original PHP pages are intentionally retained in this migration branch until their feature parity is completed and tested. Do not delete the old PHP implementation or switch production traffic yet.
