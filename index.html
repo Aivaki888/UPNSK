@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayGift — подарочные сертификаты PS · Xbox · Steam</title>
+<meta name="description" content="PlayGift — витрина идей подарков и сертификатов для PlayStation, Xbox и Steam.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://raw.githubusercontent.com/Aivaki888/UPNSK/main/assets/css/style.css">
+<style>
+:root{scroll-behavior:smooth}body{font-family:Comfortaa,system-ui,sans-serif}.hero-home{min-height:520px}.hero-media{object-fit:cover}.static-note{margin:18px auto;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--muted);font-size:.88rem}.static-note strong{color:var(--text)}.wallet-card{cursor:pointer}.mini-tool{padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}.mini-tool select,.mini-tool button{font:inherit}.tool-result{margin-top:14px;font-weight:700;min-height:28px}.design-tile .design-media{min-height:160px;display:grid;place-items:center;background:linear-gradient(135deg,#171b37,#303d72);color:white;font-size:2.1rem;font-weight:700}.nav-anchor{scroll-margin-top:100px}.hero-home .hero-visual img{width:100%;height:100%;object-fit:cover}.footer-copy{max-width:420px}
+</style>
+</head>
+<body class="page-home">
+<div class="page-shell">
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="#home"><img class="brand-logo" src="https://raw.githubusercontent.com/Aivaki888/UPNSK/main/assets/img/logo.png" alt="PlayGift"><span class="brand-text">PlayGift</span></a>
+<nav class="site-nav" id="site-nav"><a class="is-active" href="#home">Главная</a><a href="#catalog">Каталог</a><a href="#tools">Инструменты</a><a href="#about">О проекте</a></nav>
+<div class="header-actions"><div class="accent-switch"><button type="button" data-accent="ps">PS</button><button type="button" data-accent="xbox">XB</button><button type="button" data-accent="steam">ST</button></div><button class="nav-toggle" type="button" aria-label="Меню" data-nav-toggle><span></span><span></span><span></span></button><button class="theme-toggle" type="button" data-theme-toggle aria-label="Сменить тему"><span class="theme-switch"><span class="theme-switch-knob"></span></span></button></div>
+</div></header>
+<main class="site-main" id="home">
+<section class="hero hero-home"><div class="hero-orb hero-orb-a"></div><div class="hero-orb hero-orb-b"></div><div class="hero-orb hero-orb-c"></div>
+<div class="hero-copy"><span class="eyebrow">Подарки для настоящих игроков</span><h1>PlayGift</h1><p class="lead">Идеи подарков и сертификаты на баланс PlayStation, Xbox и Steam.</p><div class="cta-row"><a class="btn btn-primary" href="#catalog">Выбрать платформу</a><a class="btn btn-secondary" href="#tools">Попробовать инструменты</a></div></div>
+<div class="hero-visual"><img class="hero-media" src="https://raw.githubusercontent.com/Aivaki888/UPNSK/main/assets/img/hero.jpg" alt="PlayGift — игровые подарки"></div></section>
+<div class="container"><div class="static-note"><strong>Демо-версия для GitHub Pages.</strong> Это статический сайт: каталог, подбор и колесо работают в браузере. Регистрация, личный кабинет, сохранение заказов и проверка кодов требуют PHP-сервера и базы данных и здесь отключены.</div></div>
+<section class="section" id="catalog"><div class="container"><div class="section-head"><h2 class="section-title">Выберите платформу</h2><p class="section-text">Подберите направление подарка для игрока.</p></div>
+<div class="feature-grid wallet-grid">
+<a class="feature-item wallet-card" href="#tools" data-platform="PlayStation"><div class="platform-icon platform-icon-lg">PS</div><h3>PlayStation</h3><p>Подарок для кошелька PSN и игр на PlayStation.</p></a>
+<a class="feature-item wallet-card" href="#tools" data-platform="Xbox"><div class="platform-icon platform-icon-lg">XB</div><h3>Xbox</h3><p>Идеи для баланса Xbox и Microsoft Store.</p></a>
+<a class="feature-item wallet-card" href="#tools" data-platform="Steam"><div class="platform-icon platform-icon-lg">ST</div><h3>Steam</h3><p>Подарок для игр, дополнений и кошелька Steam.</p></a>
+</div></div></section>
+<section class="section section-alt"><div class="container"><div class="section-head"><h2 class="section-title">Популярные идеи</h2><p class="section-text">Выберите сумму и платформу — это демонстрационная витрина.</p></div>
+<div class="design-grid">
+<article class="design-tile"><div class="design-media">PLAYSTATION</div><div class="design-body"><span class="stat-pill">PSN</span><h3>Для приключений</h3><p class="muted">Игры, дополнения и подписки.</p><div class="design-meta"><span>от $10</span><a href="#tools" data-pick="PlayStation">Выбрать</a></div></div></article>
+<article class="design-tile"><div class="design-media">XBOX</div><div class="design-body"><span class="stat-pill">XBOX</span><h3>Для новых миров</h3><p class="muted">Покупки в Microsoft Store.</p><div class="design-meta"><span>от $10</span><a href="#tools" data-pick="Xbox">Выбрать</a></div></div></article>
+<article class="design-tile"><div class="design-media">STEAM</div><div class="design-body"><span class="stat-pill">STEAM</span><h3>Для игровой библиотеки</h3><p class="muted">Игры и контент в Steam.</p><div class="design-meta"><span>от $5</span><a href="#tools" data-pick="Steam">Выбрать</a></div></div></article>
+</div></div></section>
+<section class="section" id="tools"><div class="container"><div class="section-head"><h2 class="section-title">Инструменты выбора</h2><p class="section-text">Небольшие интерактивные функции, работающие без сервера.</p></div>
+<div class="feature-grid">
+<div class="mini-tool"><h3>Подбор подарка</h3><p class="muted">Выберите платформу и примерную сумму.</p><label for="platform">Платформа</label><select id="platform"><option>PlayStation</option><option>Xbox</option><option>Steam</option></select><label for="amount">Сумма</label><select id="amount"><option value="10">$10</option><option value="25">$25</option><option value="50">$50</option><option value="100">$100</option></select><button class="btn btn-primary" id="recommend" type="button">Подобрать</button><div class="tool-result" id="recommend-result" aria-live="polite"></div></div>
+<div class="mini-tool"><h3>Колесо удачи</h3><p class="muted">Случайная идея для игрового подарка.</p><button class="btn btn-secondary" id="spin" type="button">Крутить колесо</button><div class="tool-result" id="spin-result" aria-live="polite">Нажмите, чтобы получить идею.</div></div>
+</div></div></section>
+<section class="section section-alt" id="about"><div class="container"><div class="section-head"><h2 class="section-title">О PlayGift</h2><p class="section-text">Проект-витрина для идей игровых подарков.</p></div><div class="feature-grid"><article class="feature-item"><h3>Три платформы</h3><p>PlayStation, Xbox и Steam собраны в одном месте.</p></article><article class="feature-item"><h3>Быстрый выбор</h3><p>Подберите направление и сумму прямо на странице.</p></article><article class="feature-item"><h3>Статическая публикация</h3><p>Сайт доступен по HTTPS через GitHub Pages.</p></article></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><div class="brand brand-footer"><img class="brand-logo" src="https://raw.githubusercontent.com/Aivaki888/UPNSK/main/assets/img/logo.png" alt=""><span class="brand-text">PlayGift</span></div><p class="footer-copy">Идеи игровых подарков для PlayStation, Xbox и Steam.</p></div><div class="footer-col"><h2 class="footer-title">Разделы</h2><ul class="footer-links"><li><a href="#catalog">Платформы</a></li><li><a href="#tools">Подбор подарка</a></li><li><a href="#about">О проекте</a></li></ul></div><div class="footer-col"><h2 class="footer-title">Статус</h2><p class="footer-copy">Статическая версия GitHub Pages. Backend-функции отключены.</p></div></div><div class="container footer-bottom"><span>© 2026 PlayGift</span><span>PlayStation · Xbox · Steam</span></div></footer>
+</div>
+<div class="scroll-progress" data-scroll-progress><span></span></div><button class="back-top" type="button" data-back-top aria-label="Наверх">↑</button>
+<script>
+(()=>{const $=s=>document.querySelector(s);const platform=$('#platform'),amount=$('#amount');document.querySelectorAll('[data-platform]').forEach(a=>a.addEventListener('click',()=>platform.value=a.dataset.platform));document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>platform.value=a.dataset.pick));$('#recommend').addEventListener('click',()=>{$('#recommend-result').textContent='Идея: сертификат '+platform.value+' на '+amount.value+'. Это пример подбора, заказ не оформляется.'});const ideas=['Сертификат Steam на $25','Подарок PlayStation на $50','Пополнение Xbox на $10','Игровой подарок на $100'];$('#spin').addEventListener('click',()=>{$('#spin-result').textContent=ideas[Math.floor(Math.random()*ideas.length)]});document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';localStorage.setItem('playgift-theme',dark?'dark':'light')}));document.querySelectorAll('[data-accent]').forEach(b=>b.addEventListener('click',()=>document.documentElement.dataset.accent=b.dataset.accent));const nav=$('#site-nav');$('[data-nav-toggle]').addEventListener('click',()=>nav.classList.toggle('is-open'));$('[data-back-top]').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));window.addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;document.querySelector('.scroll-progress span').style.width=(h?scrollY/h*100:0)+'%';document.querySelector('[data-back-top]').classList.toggle('is-visible',scrollY>500)})})();
+</script>
+</body></html>
