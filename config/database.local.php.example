@@ -1,0 +1,10 @@
+<?php
+// Copy this file to database.local.php and fill in the values from your hosting panel.
+// Do not commit database.local.php or share its password publicly.
+return [
+    'DB_HOST' => 'YOUR_MYSQL_HOST',
+    'DB_PORT' => '3306',
+    'DB_NAME' => 'YOUR_DATABASE_NAME',
+    'DB_USER' => 'YOUR_DATABASE_USER',
+    'DB_PASS' => 'YOUR_DATABASE_PASSWORD',
+];
